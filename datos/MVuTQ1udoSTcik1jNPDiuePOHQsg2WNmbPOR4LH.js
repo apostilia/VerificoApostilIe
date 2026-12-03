@@ -1,7 +1,7 @@
 // Archivo: datos/persona1.js
 const REGISTRO = {
   numero: "15523274",
-  documento: "Legalizacion de certificados o documentos emitidos por el SERECI, para el exterior",
+  documento: "CERTIFICADO DE NACIMIENTO (DUPLICADO)",
   entidad: "SERVICIO DE REGISTRO CÍVICO – SERECI",
 
   solicitante: "JESUS PEÑA MARTINEZ",
@@ -9,13 +9,13 @@ const REGISTRO = {
   nacimiento: "25 FEB 1945",
 
   pais: "Bolivia",
-  firmadoPorDoc: "ADOLFO ERNESTO FREIRE BUSTOS",
-  cargoDoc: "DIRECTOR DEPARTAMENTAL",
+  firmadoPorDoc: "YOLY FABIANA SAAVEDRA VACA",
+  cargoDoc: "DIRECTORA DEPARTAMENTAL SANTA CRUZ",
   selloDoc: "SERVICIO DE REGISTRO CÍVICO – SERECI",
   lugarEmision: "SANTA CRUZ",
   
   fechaEmision: "02 DIC 2026",
-  autoridadApostilla: "INGRID TABATA ILLANES ARTEAGA",
+  autoridadApostilla: "JHENVER TITO ROSALES PEÑARANDA ",
   selloTimbre: "",
   firmaTipo: "FIRMADO DIGITALMENTE",
   codigoSeguridad: "KH8XC9SNQT",
