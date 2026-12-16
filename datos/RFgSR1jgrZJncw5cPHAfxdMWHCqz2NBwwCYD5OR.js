@@ -14,12 +14,12 @@ const REGISTRO = {
   selloDoc: "TRIBUNAL DEPARTAMENTAL DE JUSTICIA SANTA CRUZ - BOLIVIA",
   lugarEmision: "SANTA CRUZ",
   
-  fechaEmision: "16 DIC 2026",
+  fechaEmision: "17 DIC 2026",
   autoridadApostilla: "INGRID TABATA ILLANES ARTEAGA",
   selloTimbre: "",
   firmaTipo: "FIRMADO DIGITALMENTE",
   codigoSeguridad: "VD5PL3SOHL",
-  fechaHoraFirma: "16 DIC 2026 · 14:45:09 (UTC−04:00)",
+  fechaHoraFirma: "17 DIC 2026 · 10:15:21 (UTC−04:00)",
   institucion: "Ministerio de Relaciones Exteriores",
   pdfUrl: "./pdfs/22829381.pdf"
 };

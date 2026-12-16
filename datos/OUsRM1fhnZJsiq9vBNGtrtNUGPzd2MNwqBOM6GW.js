@@ -1,12 +1,12 @@
 // Archivo: datos/persona1.js
 const REGISTRO = {
-  numero: "16061881",
+  numero: "16052879",
   documento: "AUTORIZACION DE VIAJE AL EXTERIOR",
   entidad: "TRIBUNAL DEPARTAMENTAL DE JUSTICIA",
 
-  solicitante: "CLAINER FELIX RODRIGUEZ GUTIERREZ",
-  ci: "15588935",
-  nacimiento: "01 OCT 2013",
+  solicitante: "JHONATHAN SUXO AGUILAR",
+  ci: "14869844",
+  nacimiento: "02 DIC 2015",
 
   pais: "Bolivia",
   firmadoPorDoc: "GLADYS ALBA FRANCO",
@@ -14,12 +14,12 @@ const REGISTRO = {
   selloDoc: "TRIBUNAL DEPARTAMENTAL DE JUSTICIA SANTA CRUZ - BOLIVIA",
   lugarEmision: "SANTA CRUZ",
   
-  fechaEmision: "16 DIC 2026",
+  fechaEmision: "17 DIC 2026",
   autoridadApostilla: "INGRID TABATA ILLANES ARTEAGA",
   selloTimbre: "",
   firmaTipo: "FIRMADO DIGITALMENTE",
-  codigoSeguridad: "VD5PL3SOHL",
-  fechaHoraFirma: "16 DIC 2026 · 14:45:09 (UTC−04:00)",
+  codigoSeguridad: "EI4RA6AVZK",
+  fechaHoraFirma: "17 DIC 2026 · 10:05:09 (UTC−04:00)",
   institucion: "Ministerio de Relaciones Exteriores",
-  pdfUrl: "./pdfs/22829381.pdf"
+  pdfUrl: "./pdfs/68586463.pdf"
 };
