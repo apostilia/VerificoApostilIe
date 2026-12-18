@@ -14,12 +14,12 @@ const REGISTRO = {
   selloDoc: "SERVICIO DE REGISTRO CÍVICO – SERECI",
   lugarEmision: "SANTA CRUZ",
   
-  fechaEmision: "11 DIC 2026",
+  fechaEmision: "18 DIC 2026",
   autoridadApostilla: "JHENVER TITO ROSALES PEÑARANDA ",
   selloTimbre: "",
   firmaTipo: "FIRMADO DIGITALMENTE",
   codigoSeguridad: "ER7DZ2LIMO",
-  fechaHoraFirma: "11 DIC 2026 · 14:25:31 (UTC−04:00)",
+  fechaHoraFirma: "18 DIC 2026 · 16:25:31 (UTC−04:00)",
   institucion: "Ministerio de Relaciones Exteriores",
   pdfUrl: "./pdfs/87331437.pdf"
 };
