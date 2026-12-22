@@ -1,7 +1,7 @@
 // Archivo: datos/persona1.js
 const REGISTRO = {
   numero: "16169284",
-  documento: "CERTIFICADO DE NACIMIENTO (DUPLICADO)",
+  documento: "CERTIFICADO DE ESTADO CIVIL",
   entidad: "SERVICIO DE REGISTRO CÍVICO – SERECI",
 
   solicitante: "FABRICIO ONI MOLINA",
